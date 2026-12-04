@@ -12,11 +12,11 @@ Use it with any `ConfigReader`, or with SwiftUIConfiguration to read the values 
 
 ## Installation
 
-The package is not published yet. Add it from a local checkout next to `PropertyListConfiguration`:
+The package has no tagged release yet, so depend on the `main` branch:
 
 ```swift
 dependencies: [
-    .package(path: "../XcodeConfigProvider")
+    .package(url: "https://github.com/stalkermv/XcodeConfigProvider.git", branch: "main")
 ],
 targets: [
     .target(
